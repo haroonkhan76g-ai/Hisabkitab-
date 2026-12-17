@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HisabKitab" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.HisabKitab.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background_light</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_hisabkitab_splash_icon</item>
+        <item name="postSplashScreenTheme">@style/Theme.HisabKitab</item>
+    </style>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Standalone HisabKitab HK + Open Ledger + Financial Growth symbol (translated -26,-26 from 108x108) -->
+    <group
+        android:translateX="-26"
+        android:translateY="-26">
+        <!-- Open Ledger Folio Pages (Warm Ivory) -->
+        <path
+            android:fillColor="#FAF7F2"
+            android:pathData="M38.5,35.5 L46.2,39.0 L46.2,52.2 L38.5,52.2 Z" />
+        <path
+            android:fillColor="#FAF7F2"
+            android:pathData="M38.5,60.2 L46.2,60.2 L46.2,70.2 L38.5,68.8 Z" />
+        <path
+            android:fillColor="#FAF7F2"
+            android:pathData="M55.2,41.8 L69.2,35.5 L69.2,43.8 L55.2,57.8 Z" />
+        <path
+            android:fillColor="#FAF7F2"
+            android:pathData="M76.2,50.5 L76.2,66.0 L69.4,56.5 Z" />
+        <path
+            android:fillColor="#FAF7F2"
+            android:pathData="M61.8,63.0 L66.8,70.0 L61.8,70.0 Z" />
+
+        <!-- HK Monogram + Upward Growth Arrow (Champagne Gold) -->
+        <path
+            android:fillColor="#E5C158"
+            android:pathData="M31.5,41.5 L36.8,41.5 L36.8,70.0 L31.5,70.0 Z" />
+        <path
+            android:fillColor="#E5C158"
+            android:pathData="M36.8,53.8 L48.0,53.8 L48.0,59.0 L36.8,59.0 Z" />
+        <path
+            android:fillColor="#E5C158"
+            android:pathData="M47.8,39.5 L53.0,41.8 L53.0,73.5 L47.8,71.2 Z" />
+        <path
+            android:fillColor="#E5C158"
+            android:pathData="M55.2,60.6 L72.0,43.6 L69.2,41.0 L77.6,39.4 L76.8,47.8 L74.0,45.2 L60.2,59.2 L60.2,71.2 L55.2,73.5 Z" />
+        <path
+            android:fillColor="#E5C158"
+            android:pathData="M62.2,58.6 L66.2,54.6 L75.8,70.0 L69.6,70.0 Z" />
+    </group>
+</vector>

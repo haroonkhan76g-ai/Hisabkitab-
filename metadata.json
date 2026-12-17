@@ -1,0 +1,6 @@
+{
+  "name": "HisabKitab",
+  "description": "Private, offline-first personal finance and ledger application for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Adaptive monochrome layer strictly within 66dp center safe zone -->
+    <!-- Left open-ledger subtle folio crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38.8,35.5 L45.8,38.8 L45.8,42.4 L38.8,39.2 Z" />
+    <!-- Right open-ledger subtle folio crown -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.2,41.8 L68.8,35.5 L68.8,39.2 L55.2,45.6 Z" />
+    <!-- H left vertical stem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31.5,41.5 L36.8,41.5 L36.8,70.0 L31.5,70.0 Z" />
+    <!-- H crossbar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36.8,53.8 L48.0,53.8 L48.0,59.0 L36.8,59.0 Z" />
+    <!-- H right spine bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47.8,39.5 L53.0,41.8 L53.0,73.5 L47.8,71.2 Z" />
+    <!-- K spine + rising financial growth arrow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.2,60.6 L72.0,43.6 L69.2,41.0 L77.6,39.4 L76.8,47.8 L74.0,45.2 L60.2,59.2 L60.2,71.2 L55.2,73.5 Z" />
+    <!-- K lower-right leg -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62.2,58.6 L66.2,54.6 L75.8,70.0 L69.6,70.0 Z" />
+</vector>

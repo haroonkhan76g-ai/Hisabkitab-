@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_emerald_deep">#FF064E3B</color>
+    <color name="brand_emerald_icon_bg">#FF064E38</color>
+    <color name="brand_emerald_primary">#FF065F46</color>
+    <color name="brand_gold_accent">#FFE5C158</color>
+    <color name="brand_gold_dark">#FF9A7426</color>
+    <color name="brand_ivory_light">#FFFAF7F2</color>
+    <color name="splash_background_light">#FFFAF7F2</color>
+    <color name="splash_background_dark">#FF070E0C</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

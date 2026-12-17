@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">حساب کتاب</string>
+    <string name="app_tagline">نجی آف لائن کھاتہ</string>
+    <string name="app_brand_subtitle">ذاتی مالیات، بجٹ اور بچت</string>
+    <string name="brand_icon_content_description">حساب کتاب علامت</string>
+    <string name="nav_home">ہوم</string>
+    <string name="nav_transactions">لین دین</string>
+    <string name="nav_wallets">والٹس</string>
+    <string name="nav_reports">رپورٹس</string>
+    <string name="nav_settings">سیٹنگز</string>
+</resources>

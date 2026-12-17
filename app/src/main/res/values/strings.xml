@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">HisabKitab</string>
+    <string name="app_tagline">Private Offline Ledger</string>
+    <string name="app_brand_subtitle">Personal Finance, Budgets &amp; Savings</string>
+    <string name="brand_icon_content_description">HisabKitab emblem</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_wallets">Wallets</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+</resources>

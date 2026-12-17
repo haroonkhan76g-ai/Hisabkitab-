@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path
+        name="generated_reports"
+        path="reports/" />
+    <cache-path
+        name="shared_reports_cache"
+        path="reports/" />
+    <cache-path
+        name="shared_backups_cache"
+        path="backups/" />
+</paths>
